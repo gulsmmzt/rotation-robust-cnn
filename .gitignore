@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+code/results/data_cache.npz
+.DS_Store

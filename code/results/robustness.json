@@ -1,0 +1,84 @@
+{
+ "moments_residual_orientation": {
+  "square": {
+   "residual_std_deg": 21.899111420913542,
+   "uniform_std_deg": 25.98076211353316
+  },
+  "triangle": {
+   "residual_std_deg": 32.52033898179582,
+   "uniform_std_deg": 34.64101615137755
+  },
+  "pentagon": {
+   "residual_std_deg": 20.719480773938173,
+   "uniform_std_deg": 20.784609690826528
+  },
+  "hexagon": {
+   "residual_std_deg": 17.839922122429265,
+   "uniform_std_deg": 17.320508075688775
+  },
+  "star": {
+   "residual_std_deg": 19.973073046470173,
+   "uniform_std_deg": 20.784609690826528
+  },
+  "cross": {
+   "residual_std_deg": 23.23440181113776,
+   "uniform_std_deg": 25.98076211353316
+  },
+  "ellipse": {
+   "residual_std_deg": 2.6517538355405588,
+   "uniform_std_deg": 51.96152422706632
+  }
+ },
+ "robustness": {
+  "clean": {
+   "classical_angle_err_moments": 17.356918334960938,
+   "classical_angle_err_farthest": 2.8619449138641357,
+   "A_plain": 0.48885416666666665,
+   "C_aug360": 0.9996875,
+   "D_norm_moments": 0.9991666666666666,
+   "E_norm_farthest": 0.9996875,
+   "F_multitask": 0.9986458333333333,
+   "F_angle_err": 2.530902624130249
+  },
+  "noise σ=0.15": {
+   "classical_angle_err_moments": 17.335487365722656,
+   "classical_angle_err_farthest": 3.6160225868225098,
+   "A_plain": 0.48302083333333334,
+   "C_aug360": 0.9628125,
+   "D_norm_moments": 0.950625,
+   "E_norm_farthest": 0.9739583333333334,
+   "F_multitask": 0.9292708333333334,
+   "F_angle_err": 3.7456984519958496
+  },
+  "noise σ=0.30": {
+   "classical_angle_err_moments": 17.46270751953125,
+   "classical_angle_err_farthest": 7.30514669418335,
+   "A_plain": 0.35479166666666667,
+   "C_aug360": 0.6802083333333333,
+   "D_norm_moments": 0.6401041666666667,
+   "E_norm_farthest": 0.6569791666666667,
+   "F_multitask": 0.401875,
+   "F_angle_err": 8.031001091003418
+  },
+  "occlusion 20%": {
+   "classical_angle_err_moments": 18.38198471069336,
+   "classical_angle_err_farthest": 4.300880432128906,
+   "A_plain": 0.47854166666666664,
+   "C_aug360": 0.98875,
+   "D_norm_moments": 0.9572916666666667,
+   "E_norm_farthest": 0.9769791666666666,
+   "F_multitask": 0.979375,
+   "F_angle_err": 4.126633167266846
+  },
+  "occlusion 30%": {
+   "classical_angle_err_moments": 19.113548278808594,
+   "classical_angle_err_farthest": 12.079313278198242,
+   "A_plain": 0.4446875,
+   "C_aug360": 0.9096875,
+   "D_norm_moments": 0.7030208333333333,
+   "E_norm_farthest": 0.7234375,
+   "F_multitask": 0.8865625,
+   "F_angle_err": 6.812885761260986
+  }
+ }
+}
